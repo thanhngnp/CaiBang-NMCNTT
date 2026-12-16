@@ -22,7 +22,7 @@
 ## Khai báo sử dụng AI
 
 - Công cụ: Claude (Anthropic).
-- Dùng để: tóm tắt giáo trình, soạn nội dung và bố cục slide, soạn bản nháp kịch bản thuyết trình, hỗ trợ soạn bản nháp báo cáo, kiểm tra và chỉnh sửa.
+- Dùng để: tóm tắt giáo trình, soạn nội dung và bố cục slide, thiết kế slide, kiểm tra và chỉnh sửa.
 - Kiểm tra lại: đối chiếu giáo trình, sửa lời văn, chỉ nộp phần cả nhóm đã đọc và đồng ý.
 - Mục tiêu cá nhân trong PLP do từng thành viên tự quyết định.
 - Chi tiết và nhật ký prompt: xem phụ lục trong báo cáo.
