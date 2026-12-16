@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hồ sơ điện tử nhóm CaiBang – Nhập môn CNTT</title>
+<meta name="claude:search" content="Trang hồ sơ điện tử của nhóm CaiBang cho môn Nhập môn Công nghệ Thông tin, Đại học Lạc Hồng. Có thông tin nhóm, lộ trình học tập 4 năm (PLP) của từng thành viên, danh sách sản phẩm minh chứng và khai báo sử dụng AI. Giao diện xanh navy và vàng, kiểu portfolio học tập.">
+<style>
+:root{--navy:#14326B;--blue:#1F4E9E;--gold:#E0B03E;--bg:#f6f7fb;--ink:#1b2233;--mut:#5b6478;--line:#d9deea}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Times New Roman",Times,serif;font-size:18px;color:var(--ink);background:var(--bg);line-height:1.55}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.wrap{max-width:1000px;margin:0 auto;padding:0 20px}
+a{color:var(--blue)}
+</style>
+</head>
+<body>
+<style>
+header{background:var(--navy);color:#fff;border-bottom:6px solid var(--gold)}
+header .wrap{padding:44px 20px 40px}
+.kick{color:var(--gold);letter-spacing:.08em;text-transform:uppercase;font-size:14px;font-weight:bold}
+h1{font-size:38px;line-height:1.2;margin:8px 0 10px}
+header p{margin:4px 0;opacity:.92}
+nav{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}
+nav .wrap{display:flex;gap:6px;flex-wrap:wrap;padding:8px 20px}
+nav a{text-decoration:none;color:var(--navy);padding:6px 12px;border-radius:6px;font-weight:bold;font-size:16px}
+nav a:hover{background:#eaf0fb}
+</style>
+<header><div class="wrap">
+<div class="kick">Đại học Lạc Hồng · Khoa Công nghệ Thông tin · Mã học phần 111106</div>
+<h1>Hồ sơ điện tử nhóm CaiBang</h1>
+<p>Môn Nhập môn Công nghệ Thông tin – đồ án cuối kỳ</p>
+</div></header>
+<nav><div class="wrap"><a href="#nhom">Nhóm</a><a href="#plp">PLP 4 năm</a><a href="#slide">Slide</a><a href="#minhchung">Sản phẩm &amp; minh chứng</a><a href="#ai">Khai báo AI</a></div></nav>
+
+<style>
+section{padding:34px 0 8px}
+h2{font-size:28px;color:var(--navy);margin:0 0 14px;padding-left:12px;border-left:6px solid var(--gold)}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}
+.card{background:#fff;border:1px solid var(--line);border-radius:10px;padding:18px}
+.card h3{margin:0 0 4px;font-size:21px;color:var(--navy)}
+.card .dir{color:var(--mut);font-size:16px}
+</style>
+<section id="nhom"><div class="wrap">
+<h2>Thành viên nhóm</h2>
+<div class="cards">
+<div class="card"><h3>Nguyễn Hà Thanh Phong</h3></div>
+<div class="card"><h3>Huỳnh Gia Bảo</h3></div>
+<div class="card"><h3>Hà Hoàng Tú</h3></div>
+</div>
+</div></section>
+
+<style>
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px}
+.tabs button{font:inherit;font-weight:bold;font-size:17px;padding:8px 16px;border:2px solid var(--navy);background:#fff;color:var(--navy);border-radius:8px;cursor:pointer}
+.tabs button[aria-selected=true]{background:var(--navy);color:#fff}
+.tw{overflow-x:auto;background:#fff;border:1px solid var(--line);border-radius:10px}
+table{border-collapse:collapse;width:100%;min-width:720px;font-size:16.5px}
+th{background:var(--navy);color:#fff;text-align:left;padding:10px 12px}
+td{padding:10px 12px;border-top:1px solid var(--line);vertical-align:top}
+td:first-child{font-weight:bold;color:var(--navy);text-align:center;width:56px}
+.note{background:#fff8e3;border:1px solid var(--gold);border-radius:8px;padding:10px 14px;margin-top:12px;font-size:16px}
+</style>
+<section id="plp"><div class="wrap">
+<h2>Lộ trình học tập 4 năm (PLP)</h2>
+<div class="tabs" role="tablist" id="tabs"></div>
+<div class="tw"><table><thead><tr><th>Năm</th><th>Học tập</th><th>Kỹ năng &amp; chứng chỉ</th><th>Hoạt động &amp; dự án</th><th>Gắn với PLO</th></tr></thead><tbody id="body"></tbody></table></div>
+</div></section>
+
+<style>
+.vw{background:#fff;border:1px solid var(--line);border-radius:10px;padding:12px}
+.vw img{width:100%;height:auto;display:block;border:1px solid var(--line)}
+.vc{display:flex;align-items:center;justify-content:center;gap:12px;margin-top:10px}
+.vc button{font:inherit;font-weight:bold;padding:6px 16px;border:2px solid var(--navy);background:#fff;color:var(--navy);border-radius:8px;cursor:pointer}
+</style>
+<section id="slide"><div class="wrap">
+<h2>Slide thuyết trình</h2>
+<div class="vw"><img id="sim" alt="Slide thuyết trình nhóm CaiBang"><div class="vc"><button id="pv" aria-label="Slide trước">&larr;</button><span id="sn"></span><button id="nx" aria-label="Slide sau">&rarr;</button></div></div>
+</div></section>
+<style>
+.row{display:flex;gap:14px;align-items:center;justify-content:space-between;flex-wrap:wrap;background:#fff;border:1px solid var(--line);border-radius:10px;padding:14px 18px;margin-bottom:10px}
+.row b{color:var(--navy)}
+.row small{display:block;color:var(--mut);font-size:15px}
+.st{font-size:14px;font-weight:bold;padding:4px 10px;border-radius:99px;background:#eef0f6;color:var(--mut);white-space:nowrap}
+.st.ok{background:#e3f5e8;color:#1c6b36}
+.st a{color:inherit}
+</style>
+<section id="minhchung"><div class="wrap">
+<h2>Sản phẩm &amp; minh chứng</h2>
+<div class="row"><div><b>1. Báo cáo đồ án (PDF)</b><small>Theo mẫu của Khoa, có phụ lục Khai báo sử dụng AI và Nhật ký prompt</small></div><span class="st" id="s-report">Chưa cập nhật</span></div>
+<div class="row"><div><b>2. Slide thuyết trình</b><small>14 slide, nhóm CaiBang</small></div><span class="st ok"><a href="#slide">Xem trên trang này</a></span></div>
+<div class="row"><div><b>3. PLP 4 năm của từng thành viên</b><small>Xem phần PLP ở trên</small></div><span class="st ok">Có trên trang này</span></div>
+<div class="row"><div><b>4. Mã nguồn GitHub hoặc video demo</b><small>Điền link thật vào dòng LINKS trong mã trang, hoặc gửi cho người quản lý trang</small></div><span class="st" id="s-code">Chưa cập nhật</span></div>
+</div></section>
+
+<style>
+.ai{background:#fff;border:1px solid var(--line);border-radius:10px;padding:6px 18px 14px}
+.ai li{margin:8px 0}
+footer{margin:40px 0 0;background:var(--navy);color:#cdd6ea;padding:18px 0;font-size:15px;text-align:center}
+</style>
+<section id="ai"><div class="wrap">
+<h2>Khai báo sử dụng AI</h2>
+<div class="ai"><ul>
+<li><b>Công cụ:</b> Claude (Anthropic).</li>
+<li><b>Dùng để:</b> tóm tắt giáo trình; soạn nội dung, bố cục và thiết kế slide; kiểm tra và chỉnh sửa.</li>
+<li><b>Kiểm tra lại:</b> đối chiếu giáo trình, sửa lời văn, chỉ nộp phần cả nhóm đã đọc và đồng ý.</li>
+<li><b>Mục tiêu cá nhân trong PLP</b> do từng thành viên tự quyết định.</li>
+<li><b>Chi tiết và nhật ký prompt:</b> xem phụ lục trong báo cáo.</li>
+</ul></div>
+</div></section>
+<footer>Nhóm CaiBang · Nguyễn Hà Thanh Phong · Huỳnh Gia Bảo · Hà Hoàng Tú · Đại học Lạc Hồng</footer>
+
+<script>
+// LINKS: điền link thật (https://...) rồi xuất bản lại; để trống thì hiện "Chưa cập nhật"
+var LINKS={report:"https://github.com/thanhngnp/CaiBang-NMCNTT",slide:"",code:"https://github.com/thanhngnp/CaiBang-NMCNTT"};
+[["report","s-report","Có trên GitHub"],["slide","s-slide","Mở slide"],["code","s-code","Mở GitHub"]].forEach(function(x){
+  var u=LINKS[x[0]];if(/^https:\/\//.test(u)){var e=document.getElementById(x[1]);e.className="st ok";e.innerHTML='<a href="'+u+'" target="_blank" rel="noopener">'+x[2]+'</a>';}
+});
+var P=[{"n": "Phong", "r": [["Xây dựng nền tảng lập trình Python, C++ và tiếng Anh; GPA từ 3,0", "Viết ít nhất 5 chương trình nhỏ bằng Python và C++; thi thử TOEIC cuối năm", "Tạo tài khoản GitHub, đăng ít nhất 2 bài tập", "PLO1, PLO3"], ["Cấu trúc dữ liệu và giải thuật, cơ sở dữ liệu; GPA từ 3,0", "Ôn tiếng Anh mỗi tuần, hướng tới TOEIC từ 400", "Tham gia một câu lạc bộ và làm dự án có mã nguồn trên GitHub", "PLO1, PLO2"], ["Chọn chuyên sâu vào đầu năm 3", "Đạt TOEIC từ 400; 1 chứng chỉ theo hướng chuyên sâu", "Thực tập ít nhất 1 kỳ", "PLO2, PLO4, PLO5"], ["Đồ án tốt nghiệp; GPA tích lũy từ 3,0", "Hoàn thiện hồ sơ năng lực, luyện phỏng vấn", "Làm đồ án và hoàn thiện báo cáo", "PLO3, PLO5"]]}, {"n": "Bảo", "r": [["Thành thạo ngôn ngữ lập trình Python; GPA từ 3,0", "Giải được các bài tập Python cơ bản đến trung bình", "Làm 2 mini project cá nhân, đưa lên GitHub", "PLO1, PLO3"], ["Mạng máy tính, hệ điều hành; GPA từ 3,0", "Học chứng chỉ tiếng Anh, hướng tới TOEIC từ 400", "Tham gia một câu lạc bộ", "PLO1, PLO2"], ["Chọn hướng chuyên sâu về mạng", "Thực hành lab mạng Cisco, hoàn thành ít nhất 1 khóa của Cisco Networking Academy", "Làm một dự án nhóm có sản phẩm cụ thể", "PLO2, PLO4, PLO5"], ["Đồ án tốt nghiệp; GPA tích lũy từ 3,0", "Hoàn thiện hồ sơ năng lực, luyện phỏng vấn", "Tham gia thực tập tại doanh nghiệp, hoàn thành đồ án", "PLO3, PLO5"]]}, {"n": "Tú", "r": [["Học lập trình cơ bản Python; GPA từ 3,0", "Làm quen với VS Code và GitHub", "Đăng ít nhất 5 bài tập Python lên GitHub", "PLO1, PLO3"], ["Cấu trúc dữ liệu, cơ sở dữ liệu; GPA từ 3,0", "Học HTML, CSS, JavaScript", "Thực hành xây dựng website, hoàn thành 1 website đưa lên GitHub", "PLO1, PLO2"], ["Chọn chuyên ngành phù hợp", "Đạt TOEIC từ 400", "Tham gia dự án thực tế, tìm cơ hội thực tập (nộp hồ sơ ít nhất 3 nơi)", "PLO2, PLO4, PLO5"], ["Đồ án tốt nghiệp; GPA tích lũy từ 3,0", "Xây dựng CV", "Hoàn thành đồ án tốt nghiệp, chuẩn bị xin việc", "PLO3, PLO5"]]}];
+var tabs=document.getElementById("tabs"),body=document.getElementById("body");
+function show(i){
+  [].forEach.call(tabs.children,function(b,j){b.setAttribute("aria-selected",j===i)});
+  body.innerHTML="";
+  P[i].r.forEach(function(r,k){
+    var tr=document.createElement("tr");
+    [String(k+1)].concat(r).forEach(function(t){var td=document.createElement("td");td.textContent=t;tr.appendChild(td)});
+    body.appendChild(tr);
+  });
+}
+P.forEach(function(p,i){var b=document.createElement("button");b.setAttribute("role","tab");b.textContent=p.n;b.onclick=function(){show(i)};tabs.appendChild(b)});
+show(0);
+var cur=1,N=14;function go(k){cur=Math.min(N,Math.max(1,k));document.getElementById("sim").src="slides/s-"+(cur<10?"0":"")+cur+".jpg";document.getElementById("sn").textContent=cur+" / "+N}
+document.getElementById("pv").onclick=function(){go(cur-1)};document.getElementById("nx").onclick=function(){go(cur+1)};
+document.addEventListener("keydown",function(e){if(e.key==="ArrowRight")go(cur+1);if(e.key==="ArrowLeft")go(cur-1)});go(1);
+</script>
+</body>
+</html>
